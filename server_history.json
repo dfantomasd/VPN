@@ -156,7 +156,7 @@
     },
     "020e806768c8516f4ef63494": {
       "endpoint": "68.183.65.82:2083",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -442,7 +442,7 @@
     },
     "0366675a77221fc17692fa8a": {
       "endpoint": "191.217.215.228:2096",
-      "last_seen": "2026-12-07T13:13:17.457688+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "ru_probe": {
         "cached": true,
         "checked_at": 1796007619,
@@ -466,10 +466,6 @@
         "success_count": 2
       },
       "samples": [
-        {
-          "latency_ms": 589.602,
-          "success": true
-        },
         {
           "latency_ms": 1042.073,
           "services": {
@@ -519,6 +515,10 @@
         },
         {
           "latency_ms": 3440.533,
+          "success": true
+        },
+        {
+          "latency_ms": 520.227,
           "success": true
         }
       ]
@@ -816,8 +816,12 @@
     },
     "07319ad1b04bf4a4a36d4107": {
       "endpoint": "104.16.144.104:2096",
-      "last_seen": "2026-12-03T21:52:55.934007+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        },
         {
           "latency_ms": null,
           "success": false
@@ -918,20 +922,6 @@
       "endpoint": "172.64.154.211:443",
       "last_seen": "2026-11-30T15:20:52.292840+00:00",
       "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        }
-      ]
-    },
-    "0884b6c4102e3f910065095f": {
-      "endpoint": "31.77.138.5:8443",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        },
         {
           "latency_ms": null,
           "success": false
@@ -1210,7 +1200,7 @@
     },
     "0c466308866fa482175e4378": {
       "endpoint": "177.3.213.177:8444",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "ru_probe": {
         "cached": false,
         "checked_at": 1796526869,
@@ -1234,17 +1224,6 @@
         "success_count": 2
       },
       "samples": [
-        {
-          "latency_ms": 1302.305,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 1.605088,
-          "udp": true
-        },
         {
           "latency_ms": 2295.422,
           "services": {
@@ -1337,12 +1316,16 @@
         {
           "latency_ms": 3904.776,
           "success": false
+        },
+        {
+          "latency_ms": null,
+          "success": false
         }
       ]
     },
     "0c550ee74161ee55e7dd7ce4": {
       "endpoint": "188.114.98.0:443",
-      "last_seen": "2026-12-07T23:23:00.335450+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": 466.685,
@@ -1410,6 +1393,10 @@
         },
         {
           "latency_ms": 133.578,
+          "success": true
+        },
+        {
+          "latency_ms": 58.598,
           "success": true
         }
       ]
@@ -1661,6 +1648,16 @@
         }
       ]
     },
+    "0e56ce399daf6b6138864882": {
+      "endpoint": "188.114.96.9:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
     "0ea362c56bce5f40dff65b12": {
       "endpoint": "162.159.198.1:443",
       "last_seen": "2026-12-06T11:49:56.679416+00:00",
@@ -1879,6 +1876,16 @@
         }
       ]
     },
+    "0fee9e2f48e0f8ed96c45f4e": {
+      "endpoint": "179.254.127.195:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
     "0ff2d14a99a6bedff1314e79": {
       "endpoint": "86.38.214.7:8443",
       "last_seen": "2026-12-02T04:24:05.682087+00:00",
@@ -1954,6 +1961,23 @@
         {
           "latency_ms": 5993.536,
           "success": false
+        }
+      ]
+    },
+    "105d40c416d5fa35e3baefdd": {
+      "endpoint": "78.135.73.190:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": 1013.9419999999999,
+          "services": {
+            "gemini": false,
+            "telegram": true
+          },
+          "success": true,
+          "telegram_dc": true,
+          "throughput_mbps": 5.206896,
+          "udp": true
         }
       ]
     },
@@ -2125,10 +2149,21 @@
     },
     "120b44fad50a1ceff6ef96a6": {
       "endpoint": "188.114.98.0:443",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": 169.38,
+          "services": {
+            "gemini": true,
+            "telegram": true
+          },
+          "success": true,
+          "telegram_dc": true,
+          "throughput_mbps": 0.0,
+          "udp": true
+        },
+        {
+          "latency_ms": 83.074,
           "services": {
             "gemini": true,
             "telegram": true
@@ -2196,7 +2231,7 @@
     },
     "124777cac9d72e7f51732b7e": {
       "endpoint": "188.114.98.0:443",
-      "last_seen": "2026-12-07T09:03:08.154586+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -2292,7 +2327,7 @@
     },
     "1288ed5b86a727c6c1f9d2ff": {
       "endpoint": "104.21.85.220:443",
-      "last_seen": "2026-12-06T01:17:40.224296+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -2470,20 +2505,6 @@
         }
       ]
     },
-    "1337d0c601f305dd0bdd06a4": {
-      "endpoint": "162.159.38.119:443",
-      "last_seen": "2026-11-29T20:59:24.548898+00:00",
-      "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        }
-      ]
-    },
     "137bfa7748049da37a5d1da2": {
       "endpoint": "177.3.213.177:8446",
       "last_seen": "2026-12-07T13:13:17.457688+00:00",
@@ -2653,60 +2674,9 @@
         }
       ]
     },
-    "143e682f62a08275ee1944f9": {
-      "endpoint": "104.21.96.99:443",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "ru_probe": {
-        "cached": false,
-        "checked_at": 1795842101,
-        "measurement_id": "2srum664Y5zFwQ8vZ00021aLF",
-        "ok": true,
-        "probe_count": 2,
-        "probes": [
-          {
-            "asn": 8359,
-            "city": "Novosibirsk",
-            "network": "MTS",
-            "reached": true
-          },
-          {
-            "asn": 12389,
-            "city": "Yoshkar-Ola",
-            "network": "Rostelecom",
-            "reached": true
-          }
-        ],
-        "success_count": 2
-      },
-      "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": 78.78200000000001,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 5.206408,
-          "udp": true
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        }
-      ]
-    },
     "148e0f236b371d4d45848392": {
       "endpoint": "104.17.54.188:2096",
-      "last_seen": "2026-12-06T20:27:06.658644+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -2853,6 +2823,26 @@
     "1692db273e5de09899a4b62d": {
       "endpoint": "213.130.137.160:443",
       "last_seen": "2026-12-04T22:30:03.009385+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
+    "16cd03bb918f048685b630b2": {
+      "endpoint": "188.114.98.0:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
+    "1707db009f7152ddc6303206": {
+      "endpoint": "172.64.148.234:2053",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -3235,32 +3225,6 @@
           "latency_ms": null,
           "success": false
         },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        }
-      ]
-    },
-    "1ab539935d21bd35b370a08c": {
-      "endpoint": "190.93.244.166:2096",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "samples": [
         {
           "latency_ms": null,
           "success": false
@@ -4021,7 +3985,7 @@
     },
     "20b8d58ce0a36ff1bab3b257": {
       "endpoint": "153.56.231.249:443",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "ru_probe": {
         "cached": true,
         "checked_at": 1796519882,
@@ -4150,6 +4114,17 @@
           "success": true,
           "telegram_dc": true,
           "throughput_mbps": 1.92708,
+          "udp": true
+        },
+        {
+          "latency_ms": 2853.614,
+          "services": {
+            "gemini": true,
+            "telegram": true
+          },
+          "success": true,
+          "telegram_dc": true,
+          "throughput_mbps": 1.279872,
           "udp": true
         }
       ]
@@ -4316,81 +4291,6 @@
       "samples": [
         {
           "latency_ms": null,
-          "success": false
-        }
-      ]
-    },
-    "21a16897034a17a6fa264263": {
-      "endpoint": "104.21.219.160:443",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": 1018.9209999999999,
-          "services": {
-            "gemini": false,
-            "telegram": false
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 2.41276,
-          "udp": true
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": 2439.587,
-          "success": true
-        },
-        {
-          "latency_ms": 820.932,
-          "success": true
-        },
-        {
-          "latency_ms": 5869.762,
-          "success": false
-        },
-        {
-          "latency_ms": 5040.674,
-          "success": false
-        },
-        {
-          "latency_ms": 1547.2330000000002,
-          "services": {
-            "gemini": false,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.0,
-          "udp": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": 1934.198,
-          "services": {
-            "gemini": false,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.0,
-          "udp": false
-        },
-        {
-          "latency_ms": 5744.964000000001,
           "success": false
         }
       ]
@@ -4665,12 +4565,8 @@
     },
     "235f0c6bd905efcde01908a7": {
       "endpoint": "191.217.215.228:2096",
-      "last_seen": "2026-12-07T23:23:00.335450+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
-        {
-          "latency_ms": 578.179,
-          "success": true
-        },
         {
           "latency_ms": 601.448,
           "services": {
@@ -4790,6 +4686,17 @@
           "success": true,
           "telegram_dc": true,
           "throughput_mbps": 1.236888,
+          "udp": true
+        },
+        {
+          "latency_ms": 513.838,
+          "services": {
+            "gemini": false,
+            "telegram": true
+          },
+          "success": true,
+          "telegram_dc": true,
+          "throughput_mbps": 7.365968,
           "udp": true
         }
       ]
@@ -4983,6 +4890,16 @@
         }
       ]
     },
+    "2479dc59418b8c4984b67add": {
+      "endpoint": "104.21.74.214:2087",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
     "248de2a747f714ed58a0af77": {
       "endpoint": "162.159.152.4:443",
       "last_seen": "2026-12-06T11:49:56.679416+00:00",
@@ -5160,8 +5077,12 @@
     },
     "252ef025d10cacfdff95a6e7": {
       "endpoint": "188.114.98.0:2083",
-      "last_seen": "2026-12-07T13:13:17.457688+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        },
         {
           "latency_ms": null,
           "success": false
@@ -5322,16 +5243,6 @@
         {
           "latency_ms": null,
           "success": false
-        }
-      ]
-    },
-    "25d2c05139b25af580868403": {
-      "endpoint": "172.64.154.113:8443",
-      "last_seen": "2026-11-29T20:59:24.548898+00:00",
-      "samples": [
-        {
-          "latency_ms": 69.533,
-          "success": true
         }
       ]
     },
@@ -5529,6 +5440,16 @@
         }
       ]
     },
+    "287efc04f4211ce39b4953ee": {
+      "endpoint": "188.114.98.0:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
     "288b617af9240a1bf4055e2a": {
       "endpoint": "138.124.86.230:48115",
       "last_seen": "2026-12-07T00:43:07.588799+00:00",
@@ -5668,20 +5589,6 @@
         }
       ]
     },
-    "28bc7322022d09f7fba8d397": {
-      "endpoint": "188.114.98.0:443",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "samples": [
-        {
-          "latency_ms": 158.75,
-          "success": true
-        },
-        {
-          "latency_ms": 79.48700000000001,
-          "success": true
-        }
-      ]
-    },
     "297d55b3586e79d5e1b83fbc": {
       "endpoint": "104.19.144.99:8443",
       "last_seen": "2026-12-07T23:23:00.335450+00:00",
@@ -5738,11 +5645,22 @@
     },
     "29a00301c54a9decc2b2c68f": {
       "endpoint": "162.159.130.234:2096",
-      "last_seen": "2026-11-30T15:20:52.292840+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
           "success": false
+        },
+        {
+          "latency_ms": 88.502,
+          "services": {
+            "gemini": true,
+            "telegram": true
+          },
+          "success": true,
+          "telegram_dc": true,
+          "throughput_mbps": 0.0,
+          "udp": true
         }
       ]
     },
@@ -5772,6 +5690,16 @@
           "latency_ms": null,
           "success": false
         },
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
+    "2ab3dc7e4f5d227333031296": {
+      "endpoint": "99.86.127.15:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
         {
           "latency_ms": null,
           "success": false
@@ -5811,6 +5739,16 @@
         {
           "latency_ms": 86.98400000000001,
           "success": true
+        }
+      ]
+    },
+    "2b1eb9b54caf41d3e1f4da23": {
+      "endpoint": "104.18.51.212:8443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
         }
       ]
     },
@@ -6436,9 +6374,19 @@
         }
       ]
     },
+    "2d678b38d3909ee267d5d92f": {
+      "endpoint": "172.67.128.201:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
     "2dfef31400545d09293c5ae4": {
       "endpoint": "88.216.70.125:443",
-      "last_seen": "2026-12-07T09:03:08.154586+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "ru_probe": {
         "cached": true,
         "checked_at": 1795302710,
@@ -6842,7 +6790,7 @@
     },
     "3333dbb226b8f6ab6e4aeb8e": {
       "endpoint": "188.114.97.6:443",
-      "last_seen": "2026-12-06T20:27:06.658644+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -7044,7 +6992,7 @@
     },
     "33add4cdfd80b0e303e83e5f": {
       "endpoint": "188.114.97.6:443",
-      "last_seen": "2026-12-07T23:23:00.335450+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -7229,11 +7177,11 @@
     },
     "34700d80da766ba6fd727dd8": {
       "endpoint": "109.122.195.183:25565",
-      "last_seen": "2026-12-07T13:13:17.457688+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "ru_probe": {
-        "cached": true,
-        "checked_at": 1796634197,
-        "measurement_id": "2XxNj9o5HvpabKUXz00021dmB",
+        "cached": false,
+        "checked_at": 1796719205,
+        "measurement_id": "28RkK7KJb7rJ0O8i800021e91",
         "ok": false,
         "probe_count": 2,
         "probes": [
@@ -7245,7 +7193,7 @@
           },
           {
             "asn": 12389,
-            "city": "Kostroma",
+            "city": "Yoshkar-Ola",
             "network": "Rostelecom",
             "reached": false
           }
@@ -7278,22 +7226,16 @@
           "telegram_dc": true,
           "throughput_mbps": 6.639528,
           "udp": true
-        }
-      ]
-    },
-    "34a587faec119fc6e76712f7": {
-      "endpoint": "104.27.97.42:8443",
-      "last_seen": "2026-11-29T20:59:24.548898+00:00",
-      "samples": [
+        },
         {
-          "latency_ms": 886.0440000000001,
+          "latency_ms": 490.457,
           "services": {
-            "gemini": false,
+            "gemini": true,
             "telegram": true
           },
           "success": true,
           "telegram_dc": true,
-          "throughput_mbps": 5.316648,
+          "throughput_mbps": 7.728088,
           "udp": true
         }
       ]
@@ -7312,6 +7254,16 @@
           "telegram_dc": true,
           "throughput_mbps": 1.770464,
           "udp": true
+        }
+      ]
+    },
+    "34ffaa93dfcab9b2c5c1d0e3": {
+      "endpoint": "107.181.155.172:4545",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
         }
       ]
     },
@@ -7371,7 +7323,7 @@
     },
     "3555391932f22b59467dce79": {
       "endpoint": "188.114.97.6:443",
-      "last_seen": "2026-12-07T13:13:17.457688+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "ru_probe": {
         "cached": false,
         "checked_at": 1792865287,
@@ -7609,7 +7561,7 @@
     },
     "364c86aa5b37657a54db1639": {
       "endpoint": "81.90.17.116:777",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "ru_probe": {
         "cached": true,
         "checked_at": 1796685794,
@@ -7633,17 +7585,6 @@
         "success_count": 2
       },
       "samples": [
-        {
-          "latency_ms": 607.113,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 2.342224,
-          "udp": true
-        },
         {
           "latency_ms": 3412.761,
           "services": {
@@ -7743,6 +7684,10 @@
           "telegram_dc": true,
           "throughput_mbps": 6.294264,
           "udp": true
+        },
+        {
+          "latency_ms": 622.903,
+          "success": true
         }
       ]
     },
@@ -7976,9 +7921,19 @@
         }
       ]
     },
+    "38eaca37ab4ff0bc5133d7e0": {
+      "endpoint": "188.114.96.3:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
     "3952d4490653c525f42a8fca": {
       "endpoint": "104.21.18.41:443",
-      "last_seen": "2026-12-07T13:13:17.457688+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -8277,12 +8232,8 @@
     },
     "3c3c296a08c96eef358cd370": {
       "endpoint": "188.114.97.6:443",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        },
         {
           "latency_ms": null,
           "success": false
@@ -8326,6 +8277,10 @@
         {
           "latency_ms": null,
           "success": false
+        },
+        {
+          "latency_ms": null,
+          "success": false
         }
       ]
     },
@@ -8361,7 +8316,7 @@
     },
     "3c7d8e50623b6146d8b75885": {
       "endpoint": "172.67.74.10:443",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -8443,8 +8398,12 @@
     },
     "3cd0a337039636a9c2df9a51": {
       "endpoint": "88.216.182.69:443",
-      "last_seen": "2026-12-07T09:03:08.154586+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        },
         {
           "latency_ms": null,
           "success": false
@@ -8490,23 +8449,6 @@
         {
           "latency_ms": null,
           "success": false
-        }
-      ]
-    },
-    "3d622fe482f155c48857f01e": {
-      "endpoint": "136.244.95.145:443",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "samples": [
-        {
-          "latency_ms": 823.307,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 2.504432,
-          "udp": true
         }
       ]
     },
@@ -8576,7 +8518,7 @@
     },
     "3da13f38249a756f79ca5415": {
       "endpoint": "103.31.4.127:443",
-      "last_seen": "2026-12-07T09:03:08.154586+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -8815,7 +8757,7 @@
     },
     "3ea92f2f95d4ac6b703a5ed2": {
       "endpoint": "179.254.166.7:443",
-      "last_seen": "2026-12-07T02:31:34.910399+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": 1436.307,
@@ -8838,6 +8780,10 @@
         },
         {
           "latency_ms": 899.941,
+          "success": true
+        },
+        {
+          "latency_ms": 522.807,
           "success": true
         }
       ]
@@ -9110,7 +9056,7 @@
     },
     "406b842d1a063d7bf2181481": {
       "endpoint": "179.254.166.7:443",
-      "last_seen": "2026-12-07T13:13:17.457688+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": 869.691,
@@ -9123,6 +9069,17 @@
         {
           "latency_ms": 1052.071,
           "success": true
+        },
+        {
+          "latency_ms": 558.997,
+          "services": {
+            "gemini": false,
+            "telegram": true
+          },
+          "success": true,
+          "telegram_dc": true,
+          "throughput_mbps": 0.0,
+          "udp": true
         }
       ]
     },
@@ -9385,6 +9342,16 @@
         }
       ]
     },
+    "41e91716fd64885005015960": {
+      "endpoint": "104.24.225.89:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
     "41ed8e3dc93df609b8e1ecee": {
       "endpoint": "104.16.10.63:443",
       "last_seen": "2026-12-06T03:14:23.366304+00:00",
@@ -9576,6 +9543,23 @@
         }
       ]
     },
+    "42bbb44ba56b4243ae93116a": {
+      "endpoint": "45.86.158.235:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": 1321.469,
+          "services": {
+            "gemini": false,
+            "telegram": true
+          },
+          "success": true,
+          "telegram_dc": true,
+          "throughput_mbps": 1.258216,
+          "udp": true
+        }
+      ]
+    },
     "42e0a44ac0a0f2a875c3a158": {
       "endpoint": "104.21.62.113:8443",
       "last_seen": "2026-12-06T11:49:56.679416+00:00",
@@ -9601,134 +9585,6 @@
         {
           "latency_ms": null,
           "success": false
-        }
-      ]
-    },
-    "4325a561eb720a94a7adff39": {
-      "endpoint": "138.124.86.230:48115",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "ru_probe": {
-        "cached": true,
-        "checked_at": 1795902959,
-        "measurement_id": "2DNc95xTr7pcZY59700021abb",
-        "ok": false,
-        "probe_count": 2,
-        "probes": [
-          {
-            "asn": 8359,
-            "city": "Novosibirsk",
-            "network": "MTS",
-            "reached": false
-          },
-          {
-            "asn": 12389,
-            "city": "Yoshkar-Ola",
-            "network": "Rostelecom",
-            "reached": false
-          }
-        ],
-        "success_count": 0
-      },
-      "samples": [
-        {
-          "latency_ms": 677.969,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 5.234192,
-          "udp": true
-        },
-        {
-          "latency_ms": 872.3149999999999,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 3.723048,
-          "udp": true
-        },
-        {
-          "latency_ms": 580.3589999999999,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 6.014592,
-          "udp": true
-        },
-        {
-          "latency_ms": 588.663,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 5.449944,
-          "udp": true
-        },
-        {
-          "latency_ms": 855.279,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 3.612248,
-          "udp": true
-        },
-        {
-          "latency_ms": 904.339,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 3.75204,
-          "udp": true
-        },
-        {
-          "latency_ms": 565.8570000000001,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 5.967848,
-          "udp": true
-        },
-        {
-          "latency_ms": 806.141,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 4.507024,
-          "udp": true
-        },
-        {
-          "latency_ms": 795.9920000000001,
-          "success": true
-        },
-        {
-          "latency_ms": 763.771,
-          "success": true
-        },
-        {
-          "latency_ms": 865.2990000000001,
-          "success": true
         }
       ]
     },
@@ -9858,26 +9714,10 @@
         }
       ]
     },
-    "43e907a3b2eb25af0b9c7809": {
-      "endpoint": "45.130.125.160:443",
-      "last_seen": "2026-11-29T20:59:24.548898+00:00",
+    "438a6ae94d02d6c410726dd6": {
+      "endpoint": "104.17.3.81:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
         {
           "latency_ms": null,
           "success": false
@@ -9952,12 +9792,8 @@
     },
     "452f423e0c102da169d068a6": {
       "endpoint": "188.114.98.0:443",
-      "last_seen": "2026-12-04T05:54:58.422410+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
-        {
-          "latency_ms": 77.969,
-          "success": true
-        },
         {
           "latency_ms": 134.957,
           "success": true
@@ -9973,6 +9809,10 @@
         {
           "latency_ms": 121.514,
           "success": true
+        },
+        {
+          "latency_ms": null,
+          "success": false
         },
         {
           "latency_ms": null,
@@ -10401,7 +10241,7 @@
     },
     "4a29e3ac228554b7c45cf7c1": {
       "endpoint": "172.67.139.85:443",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -10887,42 +10727,6 @@
         {
           "latency_ms": 672.129,
           "success": true
-        }
-      ]
-    },
-    "4cf66bfdf312795b871fa37f": {
-      "endpoint": "192.71.82.2:443",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        }
-      ]
-    },
-    "4d748d2779ef7c33c44152de": {
-      "endpoint": "104.19.33.25:443",
-      "last_seen": "2026-11-30T02:59:52.985971+00:00",
-      "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": 7008.008,
-          "success": false
-        },
-        {
-          "latency_ms": 5738.005,
-          "success": false
         }
       ]
     },
@@ -11418,16 +11222,6 @@
           "telegram_dc": true,
           "throughput_mbps": 3.935704,
           "udp": true
-        }
-      ]
-    },
-    "50caaf041a7ab9a8589183c9": {
-      "endpoint": "104.21.27.10:8443",
-      "last_seen": "2026-11-29T20:59:24.548898+00:00",
-      "samples": [
-        {
-          "latency_ms": null,
-          "success": false
         }
       ]
     },
@@ -12259,7 +12053,7 @@
     },
     "5a05e39d0a42409725720b4e": {
       "endpoint": "188.114.97.6:2096",
-      "last_seen": "2026-12-05T14:18:23.895454+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -12318,81 +12112,6 @@
         {
           "latency_ms": 77.778,
           "success": true
-        }
-      ]
-    },
-    "5a50e37bd15376739f6cc605": {
-      "endpoint": "188.114.97.6:443",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "samples": [
-        {
-          "latency_ms": 4067.768,
-          "success": false
-        },
-        {
-          "latency_ms": 2060.669,
-          "services": {
-            "gemini": false,
-            "telegram": false
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.0,
-          "udp": false
-        },
-        {
-          "latency_ms": 2715.607,
-          "services": {
-            "gemini": false,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.0,
-          "udp": false
-        },
-        {
-          "latency_ms": 3655.872,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": 1705.963,
-          "success": true
-        },
-        {
-          "latency_ms": 4330.429999999999,
-          "success": false
-        },
-        {
-          "latency_ms": 2669.9320000000002,
-          "services": {
-            "gemini": false,
-            "telegram": false
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.0,
-          "udp": true
-        },
-        {
-          "latency_ms": 4799.899,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": 6392.186,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
         }
       ]
     },
@@ -12795,7 +12514,7 @@
     },
     "5d4883b90e059b438264d9f3": {
       "endpoint": "45.145.56.134:443",
-      "last_seen": "2026-12-05T14:18:23.895454+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": 505.317,
@@ -12822,6 +12541,10 @@
           "telegram_dc": true,
           "throughput_mbps": 0.0,
           "udp": true
+        },
+        {
+          "latency_ms": null,
+          "success": false
         }
       ]
     },
@@ -12885,7 +12608,7 @@
     },
     "5e3af03899914c4a94dfb1fa": {
       "endpoint": "78.40.209.80:8443",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "ru_probe": {
         "cached": false,
         "checked_at": 1796685786,
@@ -12974,6 +12697,17 @@
           "telegram_dc": true,
           "throughput_mbps": 0.0,
           "udp": true
+        },
+        {
+          "latency_ms": 1894.287,
+          "services": {
+            "gemini": false,
+            "telegram": true
+          },
+          "success": true,
+          "telegram_dc": true,
+          "throughput_mbps": 0.0,
+          "udp": true
         }
       ]
     },
@@ -13035,20 +12769,6 @@
       "endpoint": "164.37.224.229:443",
       "last_seen": "2026-12-04T05:54:58.422410+00:00",
       "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        }
-      ]
-    },
-    "5f7ef915b0ba1041ba494422": {
-      "endpoint": "128.140.95.89:2083",
-      "last_seen": "2026-11-30T02:59:52.985971+00:00",
-      "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        },
         {
           "latency_ms": null,
           "success": false
@@ -13225,8 +12945,12 @@
     },
     "61f5e31f0056e96a38079186": {
       "endpoint": "172.67.143.104:443",
-      "last_seen": "2026-12-07T13:13:17.457688+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        },
         {
           "latency_ms": null,
           "success": false
@@ -13235,7 +12959,7 @@
     },
     "61f61339f43b2d9c20e6e2c3": {
       "endpoint": "153.56.231.249:443",
-      "last_seen": "2026-12-07T13:13:17.457688+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": 600.256,
@@ -13281,6 +13005,10 @@
           "telegram_dc": true,
           "throughput_mbps": 0.0,
           "udp": true
+        },
+        {
+          "latency_ms": null,
+          "success": false
         }
       ]
     },
@@ -13307,7 +13035,7 @@
     },
     "6289633abc1bb8864b3c512e": {
       "endpoint": "104.16.10.2:443",
-      "last_seen": "2026-12-07T02:31:34.910399+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -13795,6 +13523,16 @@
         }
       ]
     },
+    "6685012c7090167a6b864b0a": {
+      "endpoint": "188.114.97.3:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
     "66a313c6e550786c60e0c6f9": {
       "endpoint": "104.21.30.107:8443",
       "last_seen": "2026-12-07T02:31:34.910399+00:00",
@@ -14072,7 +13810,7 @@
     },
     "67e48fc0ca56459717d4ae7b": {
       "endpoint": "5.45.107.150:8443",
-      "last_seen": "2026-12-07T09:03:08.154586+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -14383,31 +14121,6 @@
         {
           "latency_ms": null,
           "success": false
-        }
-      ]
-    },
-    "697ab0380437f194163f024b": {
-      "endpoint": "172.64.154.113:8443",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "samples": [
-        {
-          "latency_ms": 60.986,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.0,
-          "udp": true
-        },
-        {
-          "latency_ms": 71.81,
-          "success": true
-        },
-        {
-          "latency_ms": 83.75,
-          "success": true
         }
       ]
     },
@@ -14741,7 +14454,7 @@
     },
     "6c46c6203e06670325ccc2b3": {
       "endpoint": "188.114.96.9:443",
-      "last_seen": "2026-12-07T09:03:08.154586+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "ru_probe": {
         "cached": false,
         "checked_at": 1796604201,
@@ -14765,10 +14478,6 @@
         "success_count": 2
       },
       "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        },
         {
           "latency_ms": 81.413,
           "services": {
@@ -14850,6 +14559,10 @@
           "telegram_dc": true,
           "throughput_mbps": 4.726552,
           "udp": true
+        },
+        {
+          "latency_ms": null,
+          "success": false
         },
         {
           "latency_ms": null,
@@ -15747,9 +15460,13 @@
       ]
     },
     "7312f619f30f8d3dcda0976b": {
-      "endpoint": "91.107.191.193:443",
-      "last_seen": "2026-12-07T02:31:34.910399+00:00",
+      "endpoint": "91.107.250.0:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        },
         {
           "latency_ms": null,
           "success": false
@@ -16258,11 +15975,15 @@
     },
     "785a90f809d9666feb2904f7": {
       "endpoint": "172.64.150.28:443",
-      "last_seen": "2026-12-07T00:43:07.588799+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": 72.884,
           "success": true
+        },
+        {
+          "latency_ms": null,
+          "success": false
         },
         {
           "latency_ms": null,
@@ -16593,9 +16314,19 @@
         }
       ]
     },
+    "7d79723130cdb57405c8fa3b": {
+      "endpoint": "188.114.97.6:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
     "7d8d0ee8df38fc6959008d26": {
       "endpoint": "188.114.96.37:443",
-      "last_seen": "2026-12-07T23:23:00.335450+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -16853,8 +16584,12 @@
     },
     "7e198a3b5ed4ed209fda8ef2": {
       "endpoint": "104.17.156.160:2096",
-      "last_seen": "2026-12-04T19:56:22.162292+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        },
         {
           "latency_ms": null,
           "success": false
@@ -17729,6 +17464,16 @@
         }
       ]
     },
+    "856737235b119a1baa075398": {
+      "endpoint": "2.27.168.153:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
     "8585d61c3c760a7e0919d62a": {
       "endpoint": "83.143.106.4:443",
       "last_seen": "2026-12-07T00:43:07.588799+00:00",
@@ -18276,7 +18021,7 @@
     },
     "890dcd9da95316c317c2c68d": {
       "endpoint": "188.114.97.6:443",
-      "last_seen": "2026-12-06T18:19:45.447959+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -18910,67 +18655,6 @@
         }
       ]
     },
-    "8d4d38ab2f520f614f851b8a": {
-      "endpoint": "188.114.98.0:443",
-      "last_seen": "2026-11-30T02:59:52.985971+00:00",
-      "samples": [
-        {
-          "latency_ms": 1347.9509999999998,
-          "services": {
-            "gemini": false,
-            "telegram": false
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.990856,
-          "udp": true
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": 3104.851,
-          "success": true
-        },
-        {
-          "latency_ms": 1621.4569999999999,
-          "success": true
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": 3638.004,
-          "success": false
-        },
-        {
-          "latency_ms": 5655.153,
-          "success": false
-        },
-        {
-          "latency_ms": 3135.768,
-          "success": true
-        },
-        {
-          "latency_ms": 4555.009,
-          "success": false
-        },
-        {
-          "latency_ms": 4315.702,
-          "success": false
-        },
-        {
-          "latency_ms": 2496.149,
-          "success": true
-        }
-      ]
-    },
     "8d51460566cc0d52c87ee983": {
       "endpoint": "104.25.0.1:2096",
       "last_seen": "2026-12-04T05:54:58.422410+00:00",
@@ -19422,80 +19106,6 @@
         }
       ]
     },
-    "8f516ac4a094e17dd6550b4f": {
-      "endpoint": "104.16.10.72:443",
-      "last_seen": "2026-11-30T02:59:52.985971+00:00",
-      "samples": [
-        {
-          "latency_ms": 5318.679999999999,
-          "success": false
-        },
-        {
-          "latency_ms": 6453.771,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": 1154.028,
-          "services": {
-            "gemini": false,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.0,
-          "udp": false
-        },
-        {
-          "latency_ms": 2210.292,
-          "services": {
-            "gemini": false,
-            "telegram": false
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.0,
-          "udp": false
-        },
-        {
-          "latency_ms": 1639.627,
-          "services": {
-            "gemini": false,
-            "telegram": false
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.0,
-          "udp": true
-        },
-        {
-          "latency_ms": 2490.145,
-          "services": {
-            "gemini": false,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 1.261008,
-          "udp": false
-        },
-        {
-          "latency_ms": 1887.695,
-          "success": true
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": 4224.814,
-          "success": false
-        }
-      ]
-    },
     "8f5fca295238350db7c09fe6": {
       "endpoint": "91.98.107.228:1152",
       "last_seen": "2026-12-05T14:18:23.895454+00:00",
@@ -19601,16 +19211,6 @@
         },
         {
           "latency_ms": 543.972,
-          "success": true
-        }
-      ]
-    },
-    "915b8cabab8398eac2937bbc": {
-      "endpoint": "172.64.154.113:8443",
-      "last_seen": "2026-11-29T20:59:24.548898+00:00",
-      "samples": [
-        {
-          "latency_ms": 74.952,
           "success": true
         }
       ]
@@ -19727,7 +19327,7 @@
     },
     "9254597b0ff345a6793e98ec": {
       "endpoint": "104.21.80.209:443",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -19830,115 +19430,6 @@
         {
           "latency_ms": 84.152,
           "success": true
-        }
-      ]
-    },
-    "9492e40d4772f8ddce4a2350": {
-      "endpoint": "31.77.144.255:8444",
-      "last_seen": "2026-11-29T20:59:24.548898+00:00",
-      "ru_probe": {
-        "cached": true,
-        "checked_at": 1795902954,
-        "measurement_id": "2Upjo2JLIYhGAIDtj00021abb",
-        "ok": false,
-        "probe_count": 2,
-        "probes": [
-          {
-            "asn": 8359,
-            "city": "Novosibirsk",
-            "network": "MTS",
-            "reached": false
-          },
-          {
-            "asn": 12389,
-            "city": "Yoshkar-Ola",
-            "network": "Rostelecom",
-            "reached": false
-          }
-        ],
-        "success_count": 0
-      },
-      "samples": [
-        {
-          "latency_ms": 740.261,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 6.896312,
-          "udp": true
-        },
-        {
-          "latency_ms": 2956.7290000000003,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 2.055616,
-          "udp": true
-        },
-        {
-          "latency_ms": 742.2180000000001,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 4.950912,
-          "udp": true
-        },
-        {
-          "latency_ms": 587.8870000000001,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 7.430336,
-          "udp": true
-        },
-        {
-          "latency_ms": 935.877,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 4.841544,
-          "udp": true
-        },
-        {
-          "latency_ms": 1144.9279999999999,
-          "services": {
-            "gemini": false,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 4.865288,
-          "udp": true
-        },
-        {
-          "latency_ms": 859.58,
-          "services": {
-            "gemini": false,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 4.289432,
-          "udp": true
-        },
-        {
-          "latency_ms": 5468.28,
-          "success": false
         }
       ]
     },
@@ -20367,16 +19858,6 @@
         },
         {
           "latency_ms": null,
-          "success": false
-        }
-      ]
-    },
-    "97933a2fa29dd509b0db42fa": {
-      "endpoint": "104.21.70.228:443",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "samples": [
-        {
-          "latency_ms": 3940.772,
           "success": false
         }
       ]
@@ -21151,7 +20632,7 @@
     },
     "9b8e45d554da27da60ecd7d6": {
       "endpoint": "45.145.56.45:443",
-      "last_seen": "2026-12-07T09:03:08.154586+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "ru_probe": {
         "cached": false,
         "checked_at": 1796634194,
@@ -21219,12 +20700,16 @@
           "telegram_dc": true,
           "throughput_mbps": 6.547384,
           "udp": true
+        },
+        {
+          "latency_ms": 541.059,
+          "success": true
         }
       ]
     },
     "9b8fbb9ec2230325c4d22b3a": {
       "endpoint": "141.101.115.71:8443",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -21408,6 +20893,16 @@
         }
       ]
     },
+    "9d23df6cb34e2a22a4e86405": {
+      "endpoint": "172.66.44.124:2096",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
     "9d39fdcc593371767f9c06de": {
       "endpoint": "146.75.117.242:443",
       "last_seen": "2026-12-05T04:19:24.305892+00:00",
@@ -21542,8 +21037,12 @@
     },
     "9e53948a9f3b2f2a1f99baf5": {
       "endpoint": "192.248.180.203:8443",
-      "last_seen": "2026-12-07T13:13:17.457688+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        },
         {
           "latency_ms": null,
           "success": false
@@ -21676,23 +21175,12 @@
         }
       ]
     },
-    "9fc3e95aef49a5e979b5fc67": {
+    "9f852597ad2a91d321dffb3d": {
       "endpoint": "188.114.98.0:443",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
-          "latency_ms": 2118.7019999999998,
-          "services": {
-            "gemini": false,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 1.05808,
-          "udp": true
-        },
-        {
-          "latency_ms": 1878.732,
+          "latency_ms": 52.23,
           "success": true
         }
       ]
@@ -21780,6 +21268,16 @@
           "latency_ms": null,
           "success": false
         },
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
+    "a142ffba0760efe643f340a3": {
+      "endpoint": "104.20.16.17:2083",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
         {
           "latency_ms": null,
           "success": false
@@ -22199,85 +21697,13 @@
         }
       ]
     },
-    "a4412c6998e1555a69cf68cd": {
-      "endpoint": "104.18.40.171:443",
-      "last_seen": "2026-11-30T02:59:52.985971+00:00",
+    "a40f9b69465c8eabcb565347": {
+      "endpoint": "5.175.161.102:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
           "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": 207.847,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.0,
-          "udp": true
-        },
-        {
-          "latency_ms": 249.45899999999997,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.0,
-          "udp": true
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": 212.369,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.0,
-          "udp": true
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": 195.17399999999998,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.0,
-          "udp": true
         }
       ]
     },
@@ -22312,6 +21738,16 @@
         }
       ]
     },
+    "a519bf2d9e41d109d52d74d8": {
+      "endpoint": "152.53.236.116:8443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
     "a52882263c1500abfb7e92d7": {
       "endpoint": "172.67.75.4:2096",
       "last_seen": "2026-12-03T21:52:55.934007+00:00",
@@ -22338,7 +21774,7 @@
     },
     "a5c9d2ecc0d33789dedfc39a": {
       "endpoint": "196.242.10.64:443",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": 1357.3919999999998,
@@ -22350,6 +21786,10 @@
           "telegram_dc": true,
           "throughput_mbps": 2.52064,
           "udp": true
+        },
+        {
+          "latency_ms": null,
+          "success": false
         }
       ]
     },
@@ -22544,7 +21984,7 @@
     },
     "a7955ffc6b132f3e77c860a4": {
       "endpoint": "188.114.97.3:443",
-      "last_seen": "2026-12-07T23:23:00.335450+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -23040,7 +22480,7 @@
     },
     "a9987e7a445932c7854f5c49": {
       "endpoint": "144.31.171.12:443",
-      "last_seen": "2026-12-07T02:31:34.910399+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": 851.267,
@@ -23144,6 +22584,17 @@
           "telegram_dc": true,
           "throughput_mbps": 0.0,
           "udp": true
+        },
+        {
+          "latency_ms": 3304.2470000000003,
+          "services": {
+            "gemini": false,
+            "telegram": true
+          },
+          "success": true,
+          "telegram_dc": true,
+          "throughput_mbps": 0.0,
+          "udp": true
         }
       ]
     },
@@ -23183,6 +22634,16 @@
           "latency_ms": null,
           "success": false
         },
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
+    "aa6cc9275c60dce36f10137d": {
+      "endpoint": "188.114.96.3:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
         {
           "latency_ms": null,
           "success": false
@@ -23314,7 +22775,7 @@
     },
     "aafbd708d821042ac9b0d0c9": {
       "endpoint": "89.35.14.90:443",
-      "last_seen": "2026-12-07T09:03:08.154586+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -23363,6 +22824,16 @@
         {
           "latency_ms": null,
           "success": false
+        }
+      ]
+    },
+    "ab2ec18159738704e1f83f8a": {
+      "endpoint": "188.114.98.0:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": 53.142,
+          "success": true
         }
       ]
     },
@@ -23448,7 +22919,7 @@
     },
     "abf96c0bf44cc9ee6c4548f3": {
       "endpoint": "188.114.98.0:443",
-      "last_seen": "2026-12-07T02:31:34.910399+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -23599,7 +23070,7 @@
     },
     "ac47aac66cb5b45e1e8fdfb3": {
       "endpoint": "177.3.213.177:8446",
-      "last_seen": "2026-12-07T02:31:34.910399+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": 918.001,
@@ -23641,6 +23112,10 @@
           "telegram_dc": true,
           "throughput_mbps": 4.574464,
           "udp": false
+        },
+        {
+          "latency_ms": null,
+          "success": false
         }
       ]
     },
@@ -23707,6 +23182,23 @@
         {
           "latency_ms": null,
           "success": false
+        }
+      ]
+    },
+    "ad9bb8ea5036ed0077e900d9": {
+      "endpoint": "195.137.226.32:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": 1151.194,
+          "services": {
+            "gemini": false,
+            "telegram": false
+          },
+          "success": true,
+          "telegram_dc": true,
+          "throughput_mbps": 1.546304,
+          "udp": true
         }
       ]
     },
@@ -23886,6 +23378,16 @@
           "latency_ms": 94.844,
           "success": true
         },
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
+    "aec712a80741df0733d2b2f7": {
+      "endpoint": "185.223.57.113:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
         {
           "latency_ms": null,
           "success": false
@@ -24565,7 +24067,7 @@
     },
     "b6d2bfbd5cdd485933203b34": {
       "endpoint": "89.35.14.33:443",
-      "last_seen": "2026-12-06T20:27:06.658644+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -24882,16 +24384,6 @@
         }
       ]
     },
-    "b94268311bcfa0692cc26561": {
-      "endpoint": "104.18.21.69:443",
-      "last_seen": "2026-11-30T02:59:52.985971+00:00",
-      "samples": [
-        {
-          "latency_ms": 109.43799999999999,
-          "success": true
-        }
-      ]
-    },
     "b95882b1f42827f9ed26afef": {
       "endpoint": "109.224.231.4:443",
       "last_seen": "2026-12-06T20:27:06.658644+00:00",
@@ -24904,7 +24396,7 @@
     },
     "b9633886c7da291dd3c2ca54": {
       "endpoint": "176.9.141.110:8443",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "ru_probe": {
         "cached": false,
         "checked_at": 1796698712,
@@ -24946,6 +24438,10 @@
           "telegram_dc": true,
           "throughput_mbps": 8.490888,
           "udp": true
+        },
+        {
+          "latency_ms": null,
+          "success": false
         }
       ]
     },
@@ -25299,32 +24795,6 @@
         {
           "latency_ms": null,
           "success": false
-        }
-      ]
-    },
-    "bbce84eea7a0b6ac9035af16": {
-      "endpoint": "188.114.98.0:443",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "samples": [
-        {
-          "latency_ms": 100.55699999999999,
-          "success": true
-        },
-        {
-          "latency_ms": 89.711,
-          "success": true
-        },
-        {
-          "latency_ms": 50.323,
-          "success": true
-        },
-        {
-          "latency_ms": 74.56500000000001,
-          "success": true
-        },
-        {
-          "latency_ms": 82.701,
-          "success": true
         }
       ]
     },
@@ -25748,6 +25218,16 @@
         }
       ]
     },
+    "be3a6adc9cce106811b2c98d": {
+      "endpoint": "2.26.187.183:8444",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
     "be527b8a2549f1b44e0d6d20": {
       "endpoint": "91.107.167.108:2053",
       "last_seen": "2026-12-06T09:31:30.417276+00:00",
@@ -25842,6 +25322,16 @@
           "telegram_dc": true,
           "throughput_mbps": 6.77416,
           "udp": true
+        }
+      ]
+    },
+    "be544ffdc3fc72eaa9bf71a1": {
+      "endpoint": "188.132.174.30:49449",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
         }
       ]
     },
@@ -26047,7 +25537,7 @@
     },
     "c0507f9ef4a67ac9496c6bb4": {
       "endpoint": "177.202.65.183:8443",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "ru_probe": {
         "cached": true,
         "checked_at": 1796604197,
@@ -26115,12 +25605,16 @@
         {
           "latency_ms": null,
           "success": false
+        },
+        {
+          "latency_ms": null,
+          "success": false
         }
       ]
     },
     "c09c6b1f6474f48e8c544d7e": {
       "endpoint": "188.114.96.6:443",
-      "last_seen": "2026-12-07T13:13:17.457688+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -26647,28 +26141,13 @@
         }
       ]
     },
-    "c44f425737be91471db717ba": {
-      "endpoint": "172.66.47.74:2083",
-      "last_seen": "2026-11-30T02:59:52.985971+00:00",
+    "c45832db2c6d2dc6f538c490": {
+      "endpoint": "188.114.98.0:443",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
-          "latency_ms": 241.869,
-          "success": true
-        },
-        {
-          "latency_ms": 85.423,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.0,
-          "udp": true
-        },
-        {
-          "latency_ms": 133.795,
-          "success": true
+          "latency_ms": null,
+          "success": false
         }
       ]
     },
@@ -26698,12 +26177,12 @@
     },
     "c49e7bebe37e456d13e8b633": {
       "endpoint": "45.145.56.45:443",
-      "last_seen": "2026-12-07T13:13:17.457688+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "ru_probe": {
         "cached": true,
-        "checked_at": 1796634194,
-        "measurement_id": "2JXkcUGCo9pTg1tn200021dmB",
-        "ok": false,
+        "checked_at": 1796698708,
+        "measurement_id": "2h69vKgpzBK3GMRlc00021e3W",
+        "ok": true,
         "probe_count": 2,
         "probes": [
           {
@@ -26716,10 +26195,10 @@
             "asn": 12389,
             "city": "Yoshkar-Ola",
             "network": "Rostelecom",
-            "reached": false
+            "reached": true
           }
         ],
-        "success_count": 1
+        "success_count": 2
       },
       "samples": [
         {
@@ -26743,6 +26222,17 @@
           "success": true,
           "telegram_dc": true,
           "throughput_mbps": 4.279912,
+          "udp": true
+        },
+        {
+          "latency_ms": 491.94100000000003,
+          "services": {
+            "gemini": true,
+            "telegram": true
+          },
+          "success": true,
+          "telegram_dc": true,
+          "throughput_mbps": 5.317176,
           "udp": true
         }
       ]
@@ -27537,7 +27027,7 @@
     },
     "caf0fed1c6973b5d5d508e6a": {
       "endpoint": "188.114.97.6:443",
-      "last_seen": "2026-12-07T13:13:17.457688+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -28323,8 +27813,12 @@
     },
     "d218fec5c7f1ab34544e4a30": {
       "endpoint": "89.105.195.149:443",
-      "last_seen": "2026-12-07T02:31:34.910399+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        },
         {
           "latency_ms": null,
           "success": false
@@ -28560,7 +28054,7 @@
     },
     "d321d132226a193ba2ea4a2b": {
       "endpoint": "188.114.96.6:443",
-      "last_seen": "2026-12-07T23:23:00.335450+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -28816,8 +28310,12 @@
     },
     "d44df10afe401335c6fde0a8": {
       "endpoint": "45.135.194.163:443",
-      "last_seen": "2026-12-07T02:31:34.910399+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        },
         {
           "latency_ms": null,
           "success": false
@@ -28876,45 +28374,6 @@
         {
           "latency_ms": null,
           "success": false
-        }
-      ]
-    },
-    "d53c9fa0ac4ab55592f36b08": {
-      "endpoint": "185.79.139.163:7443",
-      "last_seen": "2026-11-30T02:59:52.985971+00:00",
-      "ru_probe": {
-        "cached": false,
-        "checked_at": 1796007609,
-        "measurement_id": "2usPQHYsjQJ8MvXmB00021b3j",
-        "ok": false,
-        "probe_count": 2,
-        "probes": [
-          {
-            "asn": 8359,
-            "city": "Novosibirsk",
-            "network": "MTS",
-            "reached": false
-          },
-          {
-            "asn": 12389,
-            "city": "Yoshkar-Ola",
-            "network": "Rostelecom",
-            "reached": false
-          }
-        ],
-        "success_count": 0
-      },
-      "samples": [
-        {
-          "latency_ms": 693.298,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 5.845392,
-          "udp": true
         }
       ]
     },
@@ -29179,11 +28638,11 @@
     },
     "d83a1b7b29c487725e803937": {
       "endpoint": "31.77.144.255:8444",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "ru_probe": {
         "cached": false,
-        "checked_at": 1796557803,
-        "measurement_id": "2gJzEC2g0IJmZhPLh00021dRd",
+        "checked_at": 1796719201,
+        "measurement_id": "2AfdeZpMhdeGmofsb00021e91",
         "ok": true,
         "probe_count": 2,
         "probes": [
@@ -29203,17 +28662,6 @@
         "success_count": 2
       },
       "samples": [
-        {
-          "latency_ms": 634.626,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 5.979144,
-          "udp": true
-        },
         {
           "latency_ms": 636.755,
           "services": {
@@ -29299,6 +28747,17 @@
         {
           "latency_ms": 496.614,
           "success": true
+        },
+        {
+          "latency_ms": 768.3839999999999,
+          "services": {
+            "gemini": true,
+            "telegram": true
+          },
+          "success": true,
+          "telegram_dc": true,
+          "throughput_mbps": 4.584776,
+          "udp": true
         }
       ]
     },
@@ -29343,11 +28802,11 @@
     },
     "d8c496780cf438633a9f5b7d": {
       "endpoint": "81.90.17.116:777",
-      "last_seen": "2026-12-06T18:19:45.447959+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "ru_probe": {
         "cached": false,
-        "checked_at": 1796581191,
-        "measurement_id": "22ljDPMcJJg4uMlBI00021dXv",
+        "checked_at": 1796719202,
+        "measurement_id": "2FIWhif5MN617j9J800021e91",
         "ok": true,
         "probe_count": 2,
         "probes": [
@@ -29359,7 +28818,7 @@
           },
           {
             "asn": 12389,
-            "city": "Yoshkar-Ola",
+            "city": "Ilanskiy",
             "network": "Rostelecom",
             "reached": true
           }
@@ -29443,6 +28902,17 @@
           "success": true,
           "telegram_dc": true,
           "throughput_mbps": 3.727712,
+          "udp": true
+        },
+        {
+          "latency_ms": 599.64,
+          "services": {
+            "gemini": true,
+            "telegram": true
+          },
+          "success": true,
+          "telegram_dc": true,
+          "throughput_mbps": 5.33412,
           "udp": true
         }
       ]
@@ -29533,6 +29003,16 @@
           "latency_ms": null,
           "success": false
         },
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
+    "d9f37c4b90dce5016fea0d07": {
+      "endpoint": "2.26.187.183:8444",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
         {
           "latency_ms": null,
           "success": false
@@ -29911,6 +29391,16 @@
         }
       ]
     },
+    "db4ff7807e5cadf330387238": {
+      "endpoint": "172.67.131.125:2083",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
     "db66d485bb1b0d8ff32d7569": {
       "endpoint": "162.159.130.234:2096",
       "last_seen": "2026-11-30T15:20:52.292840+00:00",
@@ -30138,48 +29628,6 @@
         {
           "latency_ms": 447.37100000000004,
           "success": true
-        }
-      ]
-    },
-    "dd901f5c91f54065abec553d": {
-      "endpoint": "45.130.125.0:443",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
         }
       ]
     },
@@ -30574,24 +30022,14 @@
         }
       ]
     },
-    "e016e3d136b7e7d808334639": {
-      "endpoint": "206.1.101.133:443",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "samples": [
-        {
-          "latency_ms": 5027.713000000001,
-          "success": false
-        },
-        {
-          "latency_ms": 1362.178,
-          "success": true
-        }
-      ]
-    },
     "e04f4359bd26eac80d289a07": {
       "endpoint": "89.105.208.118:2083",
-      "last_seen": "2026-12-07T02:31:34.910399+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        },
         {
           "latency_ms": null,
           "success": false
@@ -31332,6 +30770,16 @@
         }
       ]
     },
+    "e43fef529f30027a049658f5": {
+      "endpoint": "104.26.9.71:2083",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "samples": [
+        {
+          "latency_ms": null,
+          "success": false
+        }
+      ]
+    },
     "e4a0bd98cb420b64a22fbbcf": {
       "endpoint": "104.18.24.194:443",
       "last_seen": "2026-12-07T09:03:08.154586+00:00",
@@ -31502,49 +30950,6 @@
         }
       ]
     },
-    "e57b025cdb93f3aad3acd3e7": {
-      "endpoint": "206.1.101.133:443",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "samples": [
-        {
-          "latency_ms": 3232.438,
-          "success": true
-        },
-        {
-          "latency_ms": 2535.9880000000003,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 1.619704,
-          "udp": true
-        },
-        {
-          "latency_ms": 3452.374,
-          "services": {
-            "gemini": false,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 0.952408,
-          "udp": true
-        },
-        {
-          "latency_ms": 1946.034,
-          "services": {
-            "gemini": true,
-            "telegram": true
-          },
-          "success": true,
-          "telegram_dc": true,
-          "throughput_mbps": 1.364736,
-          "udp": true
-        }
-      ]
-    },
     "e58fbc6bc1e05806effd6651": {
       "endpoint": "172.67.130.159:2096",
       "last_seen": "2026-12-07T13:13:17.457688+00:00",
@@ -31620,6 +31025,45 @@
         {
           "latency_ms": 653.712,
           "success": true
+        }
+      ]
+    },
+    "e5fce8ebec891a2f4e50066a": {
+      "endpoint": "107.181.155.172:4545",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
+      "ru_probe": {
+        "cached": true,
+        "checked_at": 1796698713,
+        "measurement_id": "2RXsI3pq3dfjgW7sr00021e3W",
+        "ok": false,
+        "probe_count": 2,
+        "probes": [
+          {
+            "asn": 8359,
+            "city": "Novosibirsk",
+            "network": "MTS",
+            "reached": false
+          },
+          {
+            "asn": 12389,
+            "city": "Kostroma",
+            "network": "Rostelecom",
+            "reached": false
+          }
+        ],
+        "success_count": 0
+      },
+      "samples": [
+        {
+          "latency_ms": 904.449,
+          "services": {
+            "gemini": true,
+            "telegram": true
+          },
+          "success": true,
+          "telegram_dc": true,
+          "throughput_mbps": 4.860328,
+          "udp": true
         }
       ]
     },
@@ -32422,20 +31866,6 @@
         }
       ]
     },
-    "ec8eab29f4254f5cc180bf30": {
-      "endpoint": "78.159.126.248:42130",
-      "last_seen": "2026-11-29T21:44:46.158937+00:00",
-      "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        }
-      ]
-    },
     "eca0024310905affe5594c64": {
       "endpoint": "153.56.229.45:443",
       "last_seen": "2026-12-01T05:13:40.094663+00:00",
@@ -32578,7 +32008,7 @@
     },
     "ef798a5befbd22fa3b345911": {
       "endpoint": "188.114.98.0:443",
-      "last_seen": "2026-12-06T20:27:06.658644+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -33655,7 +33085,7 @@
     },
     "f77885e0e7df22a1e7c10ab9": {
       "endpoint": "172.66.40.99:443",
-      "last_seen": "2026-12-07T13:13:17.457688+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -33878,19 +33308,9 @@
         }
       ]
     },
-    "f804d0eba39f44cfe46d03d2": {
-      "endpoint": "128.140.95.89:2087",
-      "last_seen": "2026-11-30T02:59:52.985971+00:00",
-      "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        }
-      ]
-    },
     "f86fd331db5eba4504e3da9d": {
       "endpoint": "172.64.152.23:443",
-      "last_seen": "2026-12-08T02:58:22.855816+00:00",
+      "last_seen": "2026-12-08T08:39:54.813001+00:00",
       "samples": [
         {
           "latency_ms": null,
@@ -34381,60 +33801,6 @@
     "fd5f18d235edad1639b052ff": {
       "endpoint": "172.67.130.159:2096",
       "last_seen": "2026-12-06T09:31:30.417276+00:00",
-      "samples": [
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        },
-        {
-          "latency_ms": null,
-          "success": false
-        }
-      ]
-    },
-    "fd8ee09993beae5863c56633": {
-      "endpoint": "104.21.221.158:443",
-      "last_seen": "2026-11-30T02:59:52.985971+00:00",
       "samples": [
         {
           "latency_ms": null,
